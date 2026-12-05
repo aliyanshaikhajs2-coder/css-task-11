@@ -1,0 +1,326 @@
+/* Universal Selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f6fa;
+    color: #222;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #172554;
+}
+
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+ul li a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+ul li a:hover {
+    color: yellow;
+}
+
+/* Hero Section */
+.hero {
+    height: 400px;
+    background: linear-gradient(120deg, #1e3a8a, #6d28d9);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.hero h1 {
+    font-size: 45px;
+}
+
+.hero p {
+    font-size: 18px;
+    max-width: 650px;
+    line-height: 1.6;
+}
+
+.btn {
+    padding: 13px 25px;
+    background-color: white;
+    color: #1e3a8a;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: yellow;
+    transform: translateY(-3px);
+}
+
+/* Flexbox Section */
+.flexbox {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.flexbox h2,
+.pseudo h2,
+.effects h2,
+.tooltip-section h2,
+.focus-section h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.flexbox > p,
+.pseudo > p,
+.effects > p,
+.tooltip-section > p,
+.focus-section > p {
+    color: #666;
+    margin-bottom: 35px;
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 300px;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.emoji {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #666;
+    line-height: 1.5;
+}
+
+/* Pseudo Classes */
+.pseudo {
+    padding: 60px 40px;
+    text-align: center;
+    background-color: #e8eaf6;
+}
+
+.pseudo-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.pseudo-box {
+    width: 200px;
+    padding: 30px 15px;
+    background-color: white;
+    border-radius: 8px;
+    font-weight: bold;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Pseudo Class Examples */
+.pseudo-box:first-child {
+    background-color: #bfdbfe;
+}
+
+.pseudo-box:nth-child(2) {
+    background-color: #ddd6fe;
+}
+
+.pseudo-box:nth-child(3) {
+    background-color: #fbcfe8;
+}
+
+.pseudo-box:last-child {
+    background-color: #bbf7d0;
+}
+
+/* Hover Effects */
+.effects {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.effect-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.effect {
+    width: 220px;
+    padding: 25px;
+    background-color: #1e3a8a;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+/* First Hover Effect */
+.effect-one:hover {
+    background-color: #7c3aed;
+    transform: translateY(-10px);
+}
+
+/* Second Hover Effect */
+.effect-two:hover {
+    background-color: #db2777;
+    transform: scale(1.1);
+}
+
+/* Third Hover Effect */
+.effect-three:hover {
+    background-color: #059669;
+    border-radius: 30px;
+}
+
+/* Tooltip */
+.tooltip-section {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #e8eaf6;
+}
+
+.tooltip {
+    display: inline-block;
+    position: relative;
+    padding: 15px 30px;
+    background-color: #1e3a8a;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.tooltip::after {
+    content: "This is a CSS Tooltip!";
+    position: absolute;
+    bottom: 130%;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #222;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    white-space: nowrap;
+    opacity: 0;
+    transition: 0.3s;
+}
+
+.tooltip:hover::after {
+    opacity: 1;
+}
+
+/* Focus Section */
+.focus-section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.input-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.input-container input {
+    width: 280px;
+    padding: 15px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.input-container input:focus {
+    border-color: #6d28d9;
+    box-shadow: 0 0 8px rgba(109, 40, 217, 0.3);
+}
+
+/* Footer */
+footer {
+    padding: 25px;
+    background-color: #172554;
+    color: white;
+    text-align: center;
+}
+
+/* Responsive Design */
+@media (max-width: 700px) {
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .flexbox,
+    .pseudo,
+    .effects {
+        padding: 40px 15px;
+    }
+
+}
